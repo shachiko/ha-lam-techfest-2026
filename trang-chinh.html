@@ -1,0 +1,2992 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HÀ LẦM TECHFEST 2026 — Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026</title>
+  <meta name="description" content="Trang thông tin chính thức giới thiệu Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026 (HÀ LẦM TECHFEST 2026). Chủ đề: Sáng tạo từ những điều gần gũi - Kết nối tương lai số." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230d47c4'/%3E%3Cstop offset='100%25' stop-color='%23072257'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Crect x='18' y='18' width='28' height='28' rx='6' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23dc2626'/%3E%3Cpath d='M25 10v8M32 10v8M39 10v8M25 46v8M32 46v8M39 46v8M10 25h8M10 32h8M10 39h8M46 25h8M46 32h8M46 39h8' stroke='%2338bdf8' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --white: #ffffff;
+      --bg-soft: #f4f7fc;
+      --bg-card: #ffffff;
+      --blue-deep: #072257;
+      --blue-navy: #0b2f78;
+      --blue-main: #0d47c4;
+      --blue-bright: #2563eb;
+      --blue-sky: #38bdf8;
+      --blue-soft: #eff6ff;
+      --blue-border: #dbeafe;
+      --red-main: #dc2626;
+      --red-deep: #b91c1c;
+      --red-soft: #fef2f2;
+      --red-border: #fecaca;
+      --ink: #0f172a;
+      --ink-body: #334155;
+      --ink-muted: #64748b;
+      --border: #e2e8f0;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-xs: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-sm: 0 6px 20px rgba(13, 71, 196, 0.08);
+      --shadow-md: 0 14px 36px rgba(7, 34, 87, 0.14);
+      --shadow-lg: 0 22px 54px rgba(7, 34, 87, 0.22);
+      --max-w: 1160px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      color: var(--ink);
+      background-color: var(--white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: var(--blue-main);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--red-main);
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Top accent line */
+    .top-accent {
+      height: 4px;
+      background: linear-gradient(90deg, var(--blue-deep) 0%, var(--blue-bright) 55%, var(--red-main) 100%);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 14px rgba(7, 34, 87, 0.06);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 70px;
+      padding: 8px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--ink);
+      min-width: 0;
+    }
+
+    .brand:hover {
+      color: var(--ink);
+    }
+
+    .brand-logo {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 4px 10px rgba(13, 71, 196, 0.22));
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      color: var(--blue-deep);
+      white-space: nowrap;
+    }
+
+    .brand-title span {
+      color: var(--red-main);
+    }
+
+    .brand-sub {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .main-nav a {
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.active {
+      background: var(--blue-soft);
+      color: var(--blue-main);
+    }
+
+    .main-nav a.nav-cta {
+      background: var(--red-main);
+      color: var(--white);
+      margin-left: 4px;
+    }
+
+    .main-nav a.nav-cta:hover {
+      background: var(--red-deep);
+      color: var(--white);
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--white);
+      color: var(--blue-deep);
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .menu-toggle:hover {
+      background: var(--blue-soft);
+      border-color: var(--blue-border);
+    }
+
+    /* Hero Banner Section */
+    .hero-wrap {
+      padding: 20px 0 36px;
+      background: linear-gradient(180deg, #f0f6ff 0%, #ffffff 68%);
+    }
+
+    .hero-stack-shell {
+      position: relative;
+      padding-bottom: 14px;
+    }
+
+    /* Stacked visual deck layers behind the hero */
+    .hero-stack-shell::before,
+    .hero-stack-shell::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: var(--radius-lg);
+      pointer-events: none;
+    }
+
+    .hero-stack-shell::before {
+      width: 94%;
+      height: 36px;
+      bottom: 6px;
+      background: linear-gradient(90deg, #1d4ed8, #0ea5e9);
+      opacity: 0.28;
+      z-index: 1;
+    }
+
+    .hero-stack-shell::after {
+      width: 88%;
+      height: 32px;
+      bottom: 0;
+      background: linear-gradient(90deg, #dc2626, #2563eb);
+      opacity: 0.22;
+      z-index: 0;
+    }
+
+    .hero-banner {
+      position: relative;
+      z-index: 2;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      min-height: 540px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--blue-deep);
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* Stacked animated background slides */
+    .hero-slides {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transform: scale(1.06);
+      transition: opacity 1.15s ease-in-out, transform 6s ease-out;
+      will-change: opacity, transform;
+    }
+
+    .hero-slide.is-active {
+      opacity: 1;
+      transform: scale(1);
+      z-index: 2;
+    }
+
+    .hero-slide svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      background:
+        radial-gradient(circle at 50% 44%, rgba(7, 34, 87, 0.42) 0%, rgba(7, 34, 87, 0.78) 76%),
+        linear-gradient(180deg, rgba(7, 34, 87, 0.56) 0%, rgba(7, 34, 87, 0.36) 45%, rgba(7, 34, 87, 0.88) 100%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 42px 24px 26px;
+      color: var(--white);
+      margin: auto 0;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      backdrop-filter: blur(8px);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #e0f2fe;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--red-main);
+      box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.35);
+      animation: pulse-dot 2s infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.25); opacity: 0.75; }
+    }
+
+    /* 3D Extruded Headline */
+    .hero-title-3d {
+      margin: 0 0 16px;
+      font-size: clamp(2.15rem, 6.4vw, 4.65rem);
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #ffffff;
+      text-shadow:
+        0 1px 0 #eff6ff,
+        0 2px 0 #bfdbfe,
+        0 3px 0 #60a5fa,
+        0 4px 0 #3b82f6,
+        0 5px 0 #2563eb,
+        0 6px 0 #1d4ed8,
+        0 7px 0 #1e40af,
+        0 8px 0 #b91c1c,
+        0 9px 0 #991b1b,
+        0 10px 0 #7f1d1d,
+        0 15px 28px rgba(4, 15, 42, 0.65),
+        0 0 38px rgba(56, 189, 248, 0.42);
+      transform: perspective(700px) rotateX(6deg);
+    }
+
+    .hero-event-name {
+      margin: 0 0 14px;
+      max-width: 780px;
+      font-size: clamp(1.06rem, 2.3vw, 1.42rem);
+      font-weight: 700;
+      line-height: 1.4;
+      color: #ffffff;
+      text-shadow: 0 2px 10px rgba(7, 34, 87, 0.65);
+    }
+
+    .hero-theme {
+      display: inline-block;
+      margin: 0 0 24px;
+      padding: 9px 20px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(220, 38, 38, 0.92), rgba(185, 28, 28, 0.92));
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      color: #ffffff;
+      font-size: clamp(0.9rem, 1.8vw, 1.06rem);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      box-shadow: 0 8px 22px rgba(220, 38, 38, 0.35);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--white);
+      color: var(--blue-deep);
+      box-shadow: 0 8px 20px rgba(4, 15, 42, 0.24);
+    }
+
+    .btn-primary:hover {
+      background: var(--blue-soft);
+      color: var(--blue-main);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.24);
+      color: var(--white);
+    }
+
+    /* Hero Quick Info Strip */
+    .hero-quick-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      width: 100%;
+      max-width: 960px;
+      margin-top: 4px;
+    }
+
+    .quick-card {
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+
+    .quick-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: rgba(56, 189, 248, 0.2);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #e0f2fe;
+    }
+
+    .quick-card.accent-red .quick-icon {
+      background: rgba(220, 38, 38, 0.28);
+      border-color: rgba(254, 202, 202, 0.5);
+    }
+
+    .quick-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #bae6fd;
+      margin-bottom: 2px;
+    }
+
+    .quick-value {
+      font-size: 0.89rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--white);
+    }
+
+    /* Slider bottom controls bar */
+    .hero-slider-bar {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px;
+      background: rgba(7, 34, 87, 0.72);
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      color: #e2e8f0;
+      font-size: 0.84rem;
+    }
+
+    .slide-caption-live {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      min-width: 0;
+    }
+
+    .slide-badge-num {
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--red-main);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .slide-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .slide-dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .slide-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      border: 0;
+      padding: 0;
+      background: rgba(255, 255, 255, 0.4);
+      cursor: pointer;
+      transition: width 0.25s ease, background-color 0.25s ease;
+    }
+
+    .slide-dot.is-active {
+      width: 26px;
+      background: var(--white);
+    }
+
+    .slide-arrow {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--white);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .slide-arrow:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Sections General */
+    section.page-section {
+      padding: 64px 0;
+      scroll-margin-top: 76px;
+    }
+
+    section.section-tinted {
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 740px;
+      margin-bottom: 36px;
+    }
+
+    .section-head.centered {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      border: 1px solid var(--blue-border);
+      color: var(--blue-main);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-tag .tag-accent {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--red-main);
+    }
+
+    .section-title {
+      margin: 0 0 10px;
+      font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--blue-deep);
+    }
+
+    .section-title .accent-red {
+      color: var(--red-main);
+    }
+
+    .section-desc {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--ink-body);
+    }
+
+    /* About / Giới thiệu */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .about-main-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .about-main-card h3 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      color: var(--blue-deep);
+    }
+
+    .about-main-card p {
+      margin: 0 0 14px;
+      color: var(--ink-body);
+    }
+
+    .audience-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .audience-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--blue-border);
+      color: var(--blue-deep);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .audience-pill::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--blue-bright);
+    }
+
+    .about-side {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .info-highlight-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--blue-main);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .info-highlight-box.red-bar {
+      border-left-color: var(--red-main);
+      background: linear-gradient(135deg, #ffffff 0%, #fff7f7 100%);
+    }
+
+    .info-highlight-box h4 {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      color: var(--blue-deep);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .info-highlight-box p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-body);
+    }
+
+    .metric-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .metric-box {
+      background: linear-gradient(135deg, var(--blue-deep), var(--blue-main));
+      color: var(--white);
+      border-radius: var(--radius-sm);
+      padding: 16px 12px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .metric-box.red-box {
+      background: linear-gradient(135deg, var(--red-deep), var(--red-main));
+    }
+
+    .metric-num {
+      font-size: 1.35rem;
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+
+    .metric-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      opacity: 0.92;
+    }
+
+    /* News Section / Tin tức */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .news-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-xs);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .news-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--blue-border);
+    }
+
+    .news-card.featured {
+      grid-column: span 2;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+    }
+
+    .news-thumb {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--blue-deep);
+    }
+
+    .news-card.featured .news-thumb {
+      aspect-ratio: auto;
+      min-height: 260px;
+      height: 100%;
+    }
+
+    .news-thumb svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .news-card:hover .news-thumb svg {
+      transform: scale(1.04);
+    }
+
+    .news-cat {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(7, 34, 87, 0.85);
+      color: var(--white);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      backdrop-filter: blur(4px);
+    }
+
+    .news-cat.red {
+      background: rgba(220, 38, 38, 0.92);
+    }
+
+    .news-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .news-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--blue-main);
+      margin-bottom: 8px;
+    }
+
+    .news-title {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      font-weight: 800;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+
+    .news-card.featured .news-title {
+      font-size: 1.28rem;
+    }
+
+    .news-excerpt {
+      margin: 0 0 16px;
+      font-size: 0.92rem;
+      color: var(--ink-body);
+      flex: 1;
+    }
+
+    .news-more-btn {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--blue-border);
+      background: var(--blue-soft);
+      color: var(--blue-main);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .news-more-btn:hover {
+      background: var(--blue-main);
+      border-color: var(--blue-main);
+      color: var(--white);
+    }
+
+    /* Program Section / Chương trình */
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-bottom: 28px;
+    }
+
+    .program-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px 24px;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .program-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--blue-main), var(--blue-sky));
+    }
+
+    .program-card.card-red::before {
+      background: linear-gradient(90deg, var(--red-main), #fb7185);
+    }
+
+    .program-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .program-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .program-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--blue-soft);
+      border: 1px solid var(--blue-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .program-card.card-red .program-icon {
+      background: var(--red-soft);
+      border-color: var(--red-border);
+    }
+
+    .program-folder-tag {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      background: var(--bg-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .program-name {
+      margin: 0 0 4px;
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--blue-deep);
+      letter-spacing: 0.02em;
+    }
+
+    .program-card.card-red .program-name {
+      color: var(--red-deep);
+    }
+
+    .program-sub {
+      margin: 0 0 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--blue-main);
+    }
+
+    .program-card.card-red .program-sub {
+      color: var(--red-main);
+    }
+
+    .program-text {
+      margin: 0 0 14px;
+      font-size: 0.94rem;
+      color: var(--ink-body);
+      flex: 1;
+    }
+
+    .program-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .program-chip {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      color: var(--blue-deep);
+      border: 1px solid var(--blue-border);
+    }
+
+    /* Support Activities Box */
+    .support-banner {
+      background: linear-gradient(135deg, #072257 0%, #0d47c4 65%, #1d4ed8 100%);
+      color: var(--white);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .support-banner::after {
+      content: "";
+      position: absolute;
+      right: -40px;
+      top: -40px;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(220, 38, 38, 0.32) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .support-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .support-top h3 {
+      margin: 0;
+      font-size: 1.28rem;
+      font-weight: 800;
+    }
+
+    .support-badge {
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: var(--red-main);
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .support-item {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+      backdrop-filter: blur(6px);
+    }
+
+    .support-item h4 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .support-item p {
+      margin: 0;
+      font-size: 0.89rem;
+      color: #e0f2fe;
+      line-height: 1.55;
+    }
+
+    /* Gallery Section / Hình ảnh */
+    .gallery-filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--white);
+      color: var(--ink-body);
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--blue-main);
+      color: var(--blue-main);
+    }
+
+    .filter-btn.is-active {
+      background: var(--blue-main);
+      border-color: var(--blue-main);
+      color: var(--white);
+      box-shadow: 0 4px 12px rgba(13, 71, 196, 0.24);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .gallery-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-xs);
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .gallery-card.is-hidden {
+      display: none;
+    }
+
+    .gallery-art {
+      aspect-ratio: 16 / 11;
+      overflow: hidden;
+      background: var(--blue-deep);
+    }
+
+    .gallery-art svg {
+      width: 100%;
+      height: 100%;
+      transition: transform 0.38s ease;
+    }
+
+    .gallery-card:hover .gallery-art svg {
+      transform: scale(1.05);
+    }
+
+    .gallery-caption {
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .gallery-caption strong {
+      font-size: 0.94rem;
+      color: var(--blue-deep);
+      display: block;
+    }
+
+    .gallery-caption span {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .gallery-tag-pill {
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue-main);
+      font-size: 0.72rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .gallery-tag-pill.red {
+      background: var(--red-soft);
+      color: var(--red-main);
+    }
+
+    /* Contact Section / Liên hệ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .contact-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-item:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .contact-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--blue-soft);
+      color: var(--blue-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.94rem;
+      color: var(--blue-deep);
+      margin-bottom: 2px;
+    }
+
+    .contact-item span {
+      font-size: 0.93rem;
+      color: var(--ink-body);
+    }
+
+    .hashtag-box {
+      background: linear-gradient(145deg, #f8fbff 0%, #eff6ff 60%, #fff5f5 100%);
+      border: 1px solid var(--blue-border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .hashtag-box h3 {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+      color: var(--blue-deep);
+    }
+
+    .hashtag-box p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-body);
+    }
+
+    .domain-display {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--white);
+      border: 1px solid var(--blue-border);
+      color: var(--blue-deep);
+      font-weight: 800;
+      font-size: 1.05rem;
+      box-shadow: var(--shadow-xs);
+      width: fit-content;
+    }
+
+    .hashtag-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hashtag-pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--blue-main);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .hashtag-pill.red {
+      background: var(--red-main);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--blue-deep);
+      color: #dbeafe;
+      padding: 46px 0 28px;
+      border-top: 4px solid var(--red-main);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.9fr 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .footer-brand h3 {
+      margin: 0 0 6px;
+      font-size: 1.08rem;
+      color: var(--white);
+      letter-spacing: 0.02em;
+    }
+
+    .footer-brand p {
+      margin: 0;
+      font-size: 0.89rem;
+      color: #bfdbfe;
+      line-height: 1.55;
+    }
+
+    .footer-col h4 {
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--white);
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 14px;
+    }
+
+    .footer-links a {
+      color: #cbd5e1;
+      font-size: 0.89rem;
+      font-weight: 600;
+    }
+
+    .footer-links a:hover {
+      color: var(--white);
+    }
+
+    .footer-meta-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.89rem;
+      color: #cbd5e1;
+    }
+
+    .footer-meta-list strong {
+      color: var(--white);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 20px;
+      font-size: 0.82rem;
+      color: #93c5fd;
+    }
+
+    /* Modal for News & Gallery Preview */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      background: rgba(7, 20, 52, 0.72);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 640px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      animation: modal-in 0.2s ease-out;
+    }
+
+    @keyframes modal-in {
+      from { opacity: 0; transform: translateY(12px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 2;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(7, 34, 87, 0.8);
+      color: var(--white);
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      background: var(--red-main);
+    }
+
+    .modal-visual {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--blue-deep);
+      overflow: hidden;
+    }
+
+    .modal-visual svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .modal-body {
+      padding: 22px 24px 26px;
+    }
+
+    .modal-meta {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--red-main);
+      margin-bottom: 6px;
+    }
+
+    .modal-title {
+      margin: 0 0 12px;
+      font-size: 1.3rem;
+      color: var(--blue-deep);
+      line-height: 1.35;
+    }
+
+    .modal-text {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--ink-body);
+      line-height: 1.7;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 980px) {
+      .about-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .news-card.featured {
+        grid-column: span 2;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .program-grid,
+      .support-grid,
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-quick-grid {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .main-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 18px 16px;
+        gap: 4px;
+        display: none;
+      }
+
+      .main-nav.is-open {
+        display: flex;
+      }
+
+      .main-nav a {
+        padding: 11px 14px;
+        border-radius: 10px;
+      }
+
+      .main-nav a.nav-cta {
+        margin-left: 0;
+        text-align: center;
+      }
+
+      .hero-wrap {
+        padding: 14px 0 26px;
+      }
+
+      .hero-banner {
+        min-height: 500px;
+        border-radius: 18px;
+      }
+
+      .hero-content {
+        padding: 32px 16px 20px;
+      }
+
+      .hero-title-3d {
+        font-size: clamp(1.9rem, 8.6vw, 2.85rem);
+        text-shadow:
+          0 1px 0 #eff6ff,
+          0 2px 0 #bfdbfe,
+          0 3px 0 #60a5fa,
+          0 4px 0 #2563eb,
+          0 5px 0 #1d4ed8,
+          0 6px 0 #b91c1c,
+          0 7px 0 #7f1d1d,
+          0 10px 20px rgba(4, 15, 42, 0.65);
+      }
+
+      .hero-slider-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 16px;
+      }
+
+      section.page-section {
+        padding: 48px 0;
+      }
+
+      .news-grid,
+      .program-grid,
+      .support-grid,
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .news-card.featured {
+        grid-column: span 1;
+        grid-template-columns: 1fr;
+      }
+
+      .news-card.featured .news-thumb {
+        min-height: 210px;
+      }
+
+      .metric-strip {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
+
+      .metric-num {
+        font-size: 1.12rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .brand-title {
+        font-size: 0.94rem;
+      }
+
+      .brand-sub {
+        font-size: 0.68rem;
+      }
+
+      .hero-theme {
+        font-size: 0.85rem;
+        padding: 8px 14px;
+      }
+
+      .about-main-card,
+      .contact-card,
+      .hashtag-box,
+      .support-banner {
+        padding: 20px 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-slide {
+        transition: opacity 0.3s ease;
+        transform: none !important;
+      }
+      .eyebrow-dot {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-accent" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#trang-chu" class="brand" aria-label="HÀ LẦM TECHFEST 2026 - Trang chủ">
+        <!-- Custom SVG Technology / STEM Chip Logo -->
+        <svg class="brand-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo công nghệ Hà Lầm Techfest 2026">
+          <defs>
+            <linearGradient id="logoGradBlue" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#1d4ed8" />
+              <stop offset="100%" stop-color="#072257" />
+            </linearGradient>
+            <linearGradient id="logoGradRed" x1="20" y1="20" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ef4444" />
+              <stop offset="100%" stop-color="#b91c1c" />
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#logoGradBlue)" />
+          <rect x="4" y="4" width="56" height="56" rx="14" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5" />
+          <!-- Circuit pins -->
+          <path d="M23 9v8M32 9v8M41 9v8M23 47v8M32 47v8M41 47v8M9 23h8M9 32h8M9 41h8M47 23h8M47 32h8M47 41h8" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" />
+          <!-- Chip frame -->
+          <rect x="17" y="17" width="30" height="30" rx="7" fill="#0b2f78" stroke="#ffffff" stroke-width="2.4" />
+          <!-- STEM orbital rings -->
+          <ellipse cx="32" cy="32" rx="11" ry="5" transform="rotate(-35 32 32)" stroke="#93c5fd" stroke-width="1.6" />
+          <ellipse cx="32" cy="32" rx="11" ry="5" transform="rotate(35 32 32)" stroke="#ffffff" stroke-width="1.6" />
+          <!-- Red innovation core -->
+          <circle cx="32" cy="32" r="4.5" fill="url(#logoGradRed)" stroke="#ffffff" stroke-width="1.5" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">HÀ LẦM <span>TECHFEST 2026</span></span>
+          <span class="brand-sub">Không gian số phường Hà Lầm</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mainNav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <a href="#trang-chu" class="active">Trang chủ</a>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#tin-tuc">Tin tức</a>
+        <a href="#chuong-trinh">Chương trình</a>
+        <a href="#hinh-anh">Hình ảnh</a>
+        <a href="#lien-he" class="nav-cta">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO BANNER -->
+    <div id="trang-chu" class="hero-wrap">
+      <div class="container">
+        <div class="hero-stack-shell">
+          <section class="hero-banner" aria-label="Banner chính Ngày hội Hà Lầm Techfest 2026">
+            <!-- Stacked Animated Inline SVG Slides -->
+            <div class="hero-slides" id="heroSlides" aria-hidden="true">
+              <!-- Slide 1: STEM & Microchip Innovation -->
+              <div class="hero-slide is-active" data-slide-title="Không gian Khoa học công nghệ &amp; STEM phường Hà Lầm">
+                <svg viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="s1bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#061a44" />
+                      <stop offset="52%" stop-color="#0d47c4" />
+                      <stop offset="100%" stop-color="#1e3a8a" />
+                    </linearGradient>
+                    <radialGradient id="s1glowRed" cx="84%" cy="22%" r="36%">
+                      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.52" />
+                      <stop offset="100%" stop-color="#ef4444" stop-opacity="0" />
+                    </radialGradient>
+                    <radialGradient id="s1glowCyan" cx="18%" cy="76%" r="42%">
+                      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+                      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+                  <rect width="1200" height="680" fill="url(#s1bg)" />
+                  <rect width="1200" height="680" fill="url(#s1glowRed)" />
+                  <rect width="1200" height="680" fill="url(#s1glowCyan)" />
+                  <!-- Circuit grid -->
+                  <g stroke="#93c5fd" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+                    <path d="M0 120 H320 L380 180 H520" />
+                    <path d="M0 240 H210 L270 300 H420" />
+                    <path d="M1200 150 H880 L820 210 H690" />
+                    <path d="M1200 470 H920 L860 410 H720" />
+                    <path d="M140 680 V510 L210 440 H360" />
+                    <path d="M1040 680 V530 L970 460 H830" />
+                  </g>
+                  <!-- Left STEM Atom graphic -->
+                  <g transform="translate(175 210)" opacity="0.55">
+                    <ellipse cx="0" cy="0" rx="115" ry="42" stroke="#38bdf8" stroke-width="2.5" fill="none" transform="rotate(-30)" />
+                    <ellipse cx="0" cy="0" rx="115" ry="42" stroke="#ffffff" stroke-width="2" fill="none" transform="rotate(30)" />
+                    <ellipse cx="0" cy="0" rx="115" ry="42" stroke="#f87171" stroke-width="2" fill="none" transform="rotate(90)" />
+                    <circle cx="0" cy="0" r="16" fill="#dc2626" />
+                    <circle cx="96" cy="-54" r="6" fill="#38bdf8" />
+                    <circle cx="-92" cy="52" r="6" fill="#ffffff" />
+                  </g>
+                  <!-- Right Microchip visual -->
+                  <g transform="translate(990 420)" opacity="0.5">
+                    <rect x="-78" y="-78" width="156" height="156" rx="22" fill="#072257" stroke="#60a5fa" stroke-width="3" />
+                    <rect x="-46" y="-46" width="92" height="92" rx="12" fill="#1d4ed8" stroke="#ffffff" stroke-width="2" />
+                    <circle cx="0" cy="0" r="18" fill="#dc2626" />
+                    <path d="M-40 -106v28M0 -106v28M40 -106v28M-40 78v28M0 78v28M40 78v28M-106 -40h28M-106 0h28M-106 40h28M78 -40h28M78 0h28M78 40h28" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+                  </g>
+                  <!-- Glowing nodes -->
+                  <g fill="#ffffff" opacity="0.65">
+                    <circle cx="380" cy="180" r="5" />
+                    <circle cx="820" cy="210" r="5" />
+                    <circle cx="270" cy="300" r="4" />
+                    <circle cx="860" cy="410" r="5" />
+                    <circle cx="210" cy="440" r="4" />
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Slide 2: Robotics & Engineering Arena -->
+              <div class="hero-slide" data-slide-title="ROBOFEST — Sân chơi Robotics sáng tạo cho học sinh">
+                <svg viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="s2bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#0b1f52" />
+                      <stop offset="50%" stop-color="#1e40af" />
+                      <stop offset="100%" stop-color="#082f49" />
+                    </linearGradient>
+                    <radialGradient id="s2glow" cx="22%" cy="28%" r="40%">
+                      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.48" />
+                      <stop offset="100%" stop-color="#dc2626" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+                  <rect width="1200" height="680" fill="url(#s2bg)" />
+                  <rect width="1200" height="680" fill="url(#s2glow)" />
+                  <!-- Robotic track grid -->
+                  <g stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1.5" fill="none">
+                    <path d="M0 540 L1200 540 M0 590 L1200 590 M0 640 L1200 640" />
+                    <path d="M120 680 L280 460 M360 680 L450 460 M600 680 L600 460 M840 680 L750 460 M1080 680 L920 460" />
+                  </g>
+                  <!-- Friendly Stylized Robot Left -->
+                  <g transform="translate(185 360)" opacity="0.56">
+                    <line x1="0" y1="-128" x2="0" y2="-92" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" />
+                    <circle cx="0" cy="-136" r="12" fill="#ef4444" />
+                    <rect x="-70" y="-92" width="140" height="96" rx="24" fill="#0f2d74" stroke="#ffffff" stroke-width="4" />
+                    <rect x="-48" y="-68" width="96" height="44" rx="14" fill="#071a45" stroke="#38bdf8" stroke-width="2.5" />
+                    <circle cx="-20" cy="-46" r="10" fill="#38bdf8" />
+                    <circle cx="20" cy="-46" r="10" fill="#38bdf8" />
+                    <rect x="-52" y="18" width="104" height="86" rx="18" fill="#1d4ed8" stroke="#93c5fd" stroke-width="3" />
+                    <circle cx="0" cy="60" r="18" fill="#dc2626" stroke="#ffffff" stroke-width="3" />
+                  </g>
+                  <!-- Precision Gears Right -->
+                  <g transform="translate(1010 250)" opacity="0.48" stroke="#93c5fd" stroke-width="4" fill="none">
+                    <circle cx="0" cy="0" r="76" stroke-dasharray="18 12" stroke-width="14" stroke="#60a5fa" />
+                    <circle cx="0" cy="0" r="54" fill="#0b2f78" stroke="#ffffff" stroke-width="3" />
+                    <circle cx="0" cy="0" r="20" fill="#dc2626" stroke="#ffffff" stroke-width="2.5" />
+                    <g transform="translate(-96 112)">
+                      <circle cx="0" cy="0" r="46" stroke-dasharray="14 10" stroke-width="10" stroke="#38bdf8" />
+                      <circle cx="0" cy="0" r="32" fill="#1e3a8a" stroke="#ffffff" stroke-width="2.5" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Slide 3: Digital Showcase & Connected Community -->
+              <div class="hero-slide" data-slide-title="DIGITAL SHOWCASE — Kết nối sản phẩm số 14 khu phố &amp; doanh nghiệp">
+                <svg viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="s3bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#072257" />
+                      <stop offset="48%" stop-color="#0369a1" />
+                      <stop offset="100%" stop-color="#1e3a8a" />
+                    </linearGradient>
+                    <radialGradient id="s3glow" cx="76%" cy="74%" r="42%">
+                      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.45" />
+                      <stop offset="100%" stop-color="#ef4444" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+                  <rect width="1200" height="680" fill="url(#s3bg)" />
+                  <rect width="1200" height="680" fill="url(#s3glow)" />
+                  <!-- Smart neighborhood skyline silhouette -->
+                  <g fill="#08245c" opacity="0.6">
+                    <rect x="40" y="450" width="75" height="230" rx="6" />
+                    <rect x="130" y="380" width="90" height="300" rx="6" />
+                    <rect x="240" y="470" width="70" height="210" rx="6" />
+                    <rect x="890" y="430" width="82" height="250" rx="6" />
+                    <rect x="990" y="360" width="94" height="320" rx="6" />
+                    <rect x="1100" y="460" width="70" height="220" rx="6" />
+                  </g>
+                  <!-- Connected digital constellation -->
+                  <g stroke="#7dd3fc" stroke-opacity="0.42" stroke-width="2" fill="none">
+                    <path d="M120 180 L280 120 L430 220 L250 310 Z" />
+                    <path d="M770 190 L930 110 L1080 210 L960 330 Z" />
+                    <path d="M280 120 Q600 40 930 110" stroke-dasharray="8 8" />
+                    <path d="M250 310 Q600 440 960 330" stroke-dasharray="8 8" />
+                  </g>
+                  <g>
+                    <circle cx="120" cy="180" r="10" fill="#38bdf8" />
+                    <circle cx="280" cy="120" r="13" fill="#ffffff" />
+                    <circle cx="430" cy="220" r="9" fill="#ef4444" />
+                    <circle cx="250" cy="310" r="11" fill="#60a5fa" />
+                    <circle cx="770" cy="190" r="9" fill="#ef4444" />
+                    <circle cx="930" cy="110" r="13" fill="#ffffff" />
+                    <circle cx="1080" cy="210" r="10" fill="#38bdf8" />
+                    <circle cx="960" cy="330" r="11" fill="#60a5fa" />
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Slide 4: Digital Citizen Services & Future Wave -->
+              <div class="hero-slide" data-slide-title="Trải nghiệm VNeID mức 2, Dịch vụ công trực tuyến &amp; Thanh toán số">
+                <svg viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="s4bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#0a2463" />
+                      <stop offset="55%" stop-color="#1d4ed8" />
+                      <stop offset="100%" stop-color="#7f1d1d" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="1200" height="680" fill="url(#s4bg)" />
+                  <!-- Flowing digital waves -->
+                  <path d="M0 440 Q280 340 580 430 T1200 380 L1200 680 L0 680 Z" fill="#072257" opacity="0.45" />
+                  <path d="M0 510 Q320 430 640 520 T1200 470 L1200 680 L0 680 Z" fill="#38bdf8" opacity="0.16" />
+                  <!-- Smartphone & QR Digital Shield Left -->
+                  <g transform="translate(170 310)" opacity="0.52">
+                    <rect x="-56" y="-102" width="112" height="204" rx="20" fill="#071a45" stroke="#ffffff" stroke-width="3.5" />
+                    <rect x="-42" y="-76" width="84" height="142" rx="10" fill="#1e3a8a" />
+                    <rect x="-22" y="-44" width="44" height="44" rx="6" fill="#ffffff" />
+                    <rect x="-14" y="-36" width="12" height="12" fill="#0d47c4" />
+                    <rect x="2" y="-36" width="12" height="12" fill="#dc2626" />
+                    <rect x="-14" y="-20" width="12" height="12" fill="#0d47c4" />
+                    <rect x="2" y="-20" width="12" height="12" fill="#0d47c4" />
+                    <rect x="-26" y="18" width="52" height="10" rx="5" fill="#38bdf8" />
+                    <rect x="-18" y="36" width="36" height="8" rx="4" fill="#93c5fd" />
+                  </g>
+                  <!-- Digital Shield Right -->
+                  <g transform="translate(1025 320)" opacity="0.5">
+                    <path d="M0 -92 L76 -58 V12 C76 64 40 96 0 112 C-40 96 -76 64 -76 12 V-58 Z" fill="#0b2f78" stroke="#60a5fa" stroke-width="3.5" />
+                    <path d="M-24 8 L-6 26 L30 -14" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                    <circle cx="0" cy="-42" r="10" fill="#ef4444" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="hero-scrim" aria-hidden="true"></div>
+
+            <!-- Centered Hero Foreground -->
+            <div class="hero-content">
+              <div class="hero-eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                UBND phường Hà Lầm &bull; Không gian số Hà Lầm
+              </div>
+
+              <h1 class="hero-title-3d">HÀ LẦM TECHFEST 2026</h1>
+
+              <p class="hero-event-name">Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026</p>
+
+              <p class="hero-theme">“Sáng tạo từ những điều gần gũi - Kết nối tương lai số”</p>
+
+              <div class="hero-actions">
+                <a href="#chuong-trinh" class="btn btn-primary">Khám phá Chương trình</a>
+                <a href="#tin-tuc" class="btn btn-outline-light">Xem Tin tức mới nhất</a>
+              </div>
+
+              <!-- Quick Information Cards -->
+              <div class="hero-quick-grid" aria-label="Thông tin nhanh về Ngày hội">
+                <div class="quick-card">
+                  <div class="quick-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="18" rx="2" />
+                      <line x1="16" y1="2" x2="16" y2="6" />
+                      <line x1="8" y1="2" x2="8" y2="6" />
+                      <line x1="3" y1="10" x2="21" y2="10" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="quick-label">Thời gian dự kiến</div>
+                    <div class="quick-value">Tháng 12/2026 (ngày chính thức sẽ được thông báo)</div>
+                  </div>
+                </div>
+
+                <div class="quick-card">
+                  <div class="quick-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="quick-label">Địa điểm tổ chức</div>
+                    <div class="quick-value">Sân Trường THCS Nguyễn Văn Thuộc kết hợp Nhà văn hóa Khu phố liên kề, phường Hà Lầm, thành phố Quảng Ninh</div>
+                  </div>
+                </div>
+
+                <div class="quick-card accent-red">
+                  <div class="quick-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="quick-label">Quy mô Ngày hội</div>
+                    <div class="quick-value">Dự kiến 800-1.000 người tham gia trải nghiệm</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Stacked Slider Footer Bar -->
+            <div class="hero-slider-bar">
+              <div class="slide-caption-live">
+                <span class="slide-badge-num" id="slideIndexBadge">01 / 04</span>
+                <span id="slideCaptionText">Không gian Khoa học công nghệ &amp; STEM phường Hà Lầm</span>
+              </div>
+              <div class="slide-controls">
+                <div class="slide-dots" id="slideDots" role="tablist" aria-label="Chọn khung hình banner">
+                  <button type="button" class="slide-dot is-active" data-slide="0" aria-label="Khung hình 1"></button>
+                  <button type="button" class="slide-dot" data-slide="1" aria-label="Khung hình 2"></button>
+                  <button type="button" class="slide-dot" data-slide="2" aria-label="Khung hình 3"></button>
+                  <button type="button" class="slide-dot" data-slide="3" aria-label="Khung hình 4"></button>
+                </div>
+                <button type="button" class="slide-arrow" id="prevSlide" aria-label="Khung hình trước">&#8249;</button>
+                <button type="button" class="slide-arrow" id="nextSlide" aria-label="Khung hình tiếp theo">&#8250;</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- GIỚI THIỆU -->
+    <section id="gioi-thieu" class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag"><span class="tag-accent"></span>Giới thiệu Ngày hội</div>
+          <h2 class="section-title">Không gian sáng tạo khoa học và <span class="accent-red">chuyển đổi số</span> cộng đồng</h2>
+          <p class="section-desc">
+            Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026 là sự kiện kết nối nhà trường, khu phố, doanh nghiệp và người dân trong hành trình đưa công nghệ vào đời sống hằng ngày.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main-card">
+            <div>
+              <h3>Mục đích &amp; Ý nghĩa của HÀ LẦM TECHFEST 2026</h3>
+              <p>
+                Với chủ đề <strong>“Sáng tạo từ những điều gần gũi - Kết nối tương lai số”</strong>, Ngày hội hướng tới tạo dựng một không gian giao lưu, trưng bày và trải nghiệm thực tế về khoa học công nghệ, giáo dục STEM, Robotics và các sản phẩm chuyển đổi số thiết thực ngay tại địa bàn phường.
+              </p>
+              <p>
+                Thông qua các hoạt động trưng bày, trình diễn và hướng dẫn trực tiếp, Ngày hội góp phần khơi dậy niềm yêu thích tìm tòi sáng tạo ở học sinh, thúc đẩy ứng dụng công nghệ số trong hoạt động của các khu phố, doanh nghiệp và hỗ trợ người dân tiếp cận thuận tiện hơn với các tiện ích số.
+              </p>
+            </div>
+
+            <div>
+              <strong style="font-size: 0.9rem; color: var(--blue-deep); display: block; margin-top: 8px;">Đối tượng tham gia rộng rãi:</strong>
+              <div class="audience-pills" aria-label="Đối tượng tham gia Ngày hội">
+                <span class="audience-pill">Học sinh</span>
+                <span class="audience-pill">Giáo viên</span>
+                <span class="audience-pill">14 Khu phố</span>
+                <span class="audience-pill">Doanh nghiệp địa bàn</span>
+                <span class="audience-pill">Người dân phường Hà Lầm</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <div class="info-highlight-box">
+              <h4>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d47c4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 21h18" />
+                  <path d="M5 21V7l7-4 7 4v14" />
+                  <path d="M9 21v-6h6v6" />
+                </svg>
+                Đơn vị tổ chức
+              </h4>
+              <p><strong>UBND phường Hà Lầm</strong> chủ trì tổ chức Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026.</p>
+            </div>
+
+            <div class="info-highlight-box red-bar">
+              <h4>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 16v-4" />
+                  <path d="M12 8h.01" />
+                </svg>
+                Cơ quan đầu mối triển khai
+              </h4>
+              <p><strong>Phòng Văn hóa - Xã hội</strong> phường Hà Lầm là đơn vị đầu mối điều phối, phối hợp cùng các trường học, khu phố và đơn vị đồng hành.</p>
+            </div>
+
+            <div class="metric-strip" aria-label="Các con số chính của Ngày hội">
+              <div class="metric-box">
+                <div class="metric-num">04</div>
+                <div class="metric-label">Trường học STEM</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-num">14</div>
+                <div class="metric-label">Khu phố tham gia</div>
+              </div>
+              <div class="metric-box red-box">
+                <div class="metric-num">800-1.000</div>
+                <div class="metric-label">Người dự kiến</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIN TỨC -->
+    <section id="tin-tuc" class="page-section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag"><span class="tag-accent"></span>Tin tức &amp; Cập nhật</div>
+          <h2 class="section-title">Thông tin chuẩn bị <span class="accent-red">Ngày hội 2026</span></h2>
+          <p class="section-desc">
+            Cập nhật các thông tin chính thức về công tác chuẩn bị và các hoạt động trọng tâm trong khuôn khổ Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026.
+          </p>
+        </div>
+
+        <div class="news-grid">
+          <!-- News 1 (Featured) -->
+          <article class="news-card featured" data-news-id="news-1">
+            <div class="news-thumb">
+              <span class="news-cat red">Tin nổi bật</span>
+              <svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa công tác chuẩn bị Ngày hội Hà Lầm Techfest 2026">
+                <defs>
+                  <linearGradient id="n1bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#072257" />
+                    <stop offset="55%" stop-color="#0d47c4" />
+                    <stop offset="100%" stop-color="#2563eb" />
+                  </linearGradient>
+                </defs>
+                <rect width="640" height="420" fill="url(#n1bg)" />
+                <circle cx="520" cy="90" r="140" fill="#dc2626" opacity="0.28" />
+                <circle cx="110" cy="350" r="130" fill="#38bdf8" opacity="0.24" />
+                <g stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5" fill="none">
+                  <path d="M0 90 H240 L290 140 H640" />
+                  <path d="M0 320 H360 L410 270 H640" />
+                </g>
+                <g transform="translate(320 210)">
+                  <rect x="-130" y="-76" width="260" height="152" rx="20" fill="rgba(255,255,255,0.12)" stroke="#93c5fd" stroke-width="2" />
+                  <circle cx="0" cy="-16" r="34" fill="#ffffff" opacity="0.16" />
+                  <rect x="-20" y="-36" width="40" height="40" rx="8" fill="#0b2f78" stroke="#ffffff" stroke-width="2.5" />
+                  <circle cx="0" cy="-16" r="8" fill="#ef4444" />
+                  <text x="0" y="34" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="800" letter-spacing="1">HÀ LẦM TECHFEST</text>
+                  <text x="0" y="58" text-anchor="middle" fill="#bae6fd" font-family="sans-serif" font-size="14" font-weight="700">THÁNG 12 / 2026</text>
+                </g>
+              </svg>
+            </div>
+            <div class="news-body">
+              <div class="news-meta">Tháng 12/2026 &bull; Công tác chuẩn bị</div>
+              <h3 class="news-title">Phường Hà Lầm tích cực chuẩn bị tổ chức Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số 2026</h3>
+              <p class="news-excerpt">
+                UBND phường Hà Lầm giao Phòng Văn hóa - Xã hội làm đầu mối phối hợp với các nhà trường, 14 khu phố và doanh nghiệp trên địa bàn triển khai chuẩn bị cho Ngày hội dự kiến diễn ra trong tháng 12/2026 với quy mô 800-1.000 người.
+              </p>
+              <button type="button" class="news-more-btn" data-open-news="news-1">Đọc tóm tắt &rarr;</button>
+            </div>
+          </article>
+
+          <!-- News 2 -->
+          <article class="news-card" data-news-id="news-2">
+            <div class="news-thumb">
+              <span class="news-cat">Giáo dục STEM</span>
+              <svg viewBox="0 0 600 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa 04 trường học tham gia trưng bày STEM">
+                <defs>
+                  <linearGradient id="n2bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0f2d74" />
+                    <stop offset="100%" stop-color="#0284c7" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="375" fill="url(#n2bg)" />
+                <circle cx="490" cy="80" r="90" fill="#38bdf8" opacity="0.25" />
+                <g transform="translate(300 185)">
+                  <ellipse cx="0" cy="0" rx="110" ry="42" stroke="#ffffff" stroke-width="3" fill="none" transform="rotate(-28)" />
+                  <ellipse cx="0" cy="0" rx="110" ry="42" stroke="#7dd3fc" stroke-width="3" fill="none" transform="rotate(28)" />
+                  <ellipse cx="0" cy="0" rx="110" ry="42" stroke="#fecaca" stroke-width="2.5" fill="none" transform="rotate(90)" />
+                  <circle cx="0" cy="0" r="22" fill="#dc2626" stroke="#ffffff" stroke-width="3" />
+                  <circle cx="95" cy="-48" r="8" fill="#ffffff" />
+                  <circle cx="-95" cy="48" r="8" fill="#38bdf8" />
+                </g>
+              </svg>
+            </div>
+            <div class="news-body">
+              <div class="news-meta">Tháng 12/2026 &bull; STEM EXPO</div>
+              <h3 class="news-title">04 trường học trên địa bàn phường tham gia không gian trưng bày sản phẩm STEM</h3>
+              <p class="news-excerpt">
+                Trường Mầm non Hà Lầm, Tiểu học Hà Lầm, Tiểu học Cao Thắng và THCS Nguyễn Văn Thuộc đang chuẩn bị các mô hình, sản phẩm học tập sáng tạo để giới thiệu tại Ngày hội.
+              </p>
+              <button type="button" class="news-more-btn" data-open-news="news-2">Đọc tóm tắt &rarr;</button>
+            </div>
+          </article>
+
+          <!-- News 3 -->
+          <article class="news-card" data-news-id="news-3">
+            <div class="news-thumb">
+              <span class="news-cat red">Robotics</span>
+              <svg viewBox="0 0 600 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa hoạt động Robotics học sinh Tiểu học và THCS">
+                <defs>
+                  <linearGradient id="n3bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1e3a8a" />
+                    <stop offset="65%" stop-color="#0d47c4" />
+                    <stop offset="100%" stop-color="#991b1b" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="375" fill="url(#n3bg)" />
+                <g transform="translate(300 198)">
+                  <line x1="0" y1="-112" x2="0" y2="-82" stroke="#ffffff" stroke-width="5" stroke-linecap="round" />
+                  <circle cx="0" cy="-120" r="10" fill="#ef4444" stroke="#ffffff" stroke-width="2" />
+                  <rect x="-66" y="-82" width="132" height="84" rx="22" fill="#072257" stroke="#ffffff" stroke-width="3.5" />
+                  <rect x="-44" y="-58" width="88" height="36" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+                  <circle cx="-18" cy="-40" r="8" fill="#38bdf8" />
+                  <circle cx="18" cy="-40" r="8" fill="#38bdf8" />
+                  <rect x="-48" y="14" width="96" height="72" rx="16" fill="#2563eb" stroke="#bfdbfe" stroke-width="2.5" />
+                  <circle cx="0" cy="50" r="14" fill="#dc2626" stroke="#ffffff" stroke-width="2.5" />
+                </g>
+              </svg>
+            </div>
+            <div class="news-body">
+              <div class="news-meta">Tháng 12/2026 &bull; ROBOFEST</div>
+              <h3 class="news-title">Sân chơi thi Robotics dành cho học sinh Tiểu học và THCS tại Hà Lầm Techfest 2026</h3>
+              <p class="news-excerpt">
+                Hoạt động thi Robotics được tổ chức trong khuôn khổ Ngày hội nhằm tạo môi trường giao lưu, thực hành lập trình và điều khiển robot cho học sinh Tiểu học và THCS.
+              </p>
+              <button type="button" class="news-more-btn" data-open-news="news-3">Đọc tóm tắt &rarr;</button>
+            </div>
+          </article>
+
+          <!-- News 4 -->
+          <article class="news-card" data-news-id="news-4">
+            <div class="news-thumb">
+              <span class="news-cat">Sản phẩm số</span>
+              <svg viewBox="0 0 600 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa sản phẩm số khu phố và doanh nghiệp">
+                <defs>
+                  <linearGradient id="n4bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#072257" />
+                    <stop offset="100%" stop-color="#1d4ed8" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="375" fill="url(#n4bg)" />
+                <g stroke="#7dd3fc" stroke-width="2.2" stroke-opacity="0.6" fill="none">
+                  <line x1="150" y1="120" x2="300" y2="185" />
+                  <line x1="450" y1="115" x2="300" y2="185" />
+                  <line x1="170" y1="275" x2="300" y2="185" />
+                  <line x1="440" y1="270" x2="300" y2="185" />
+                  <line x1="150" y1="120" x2="450" y2="115" stroke-dasharray="6 6" />
+                </g>
+                <circle cx="300" cy="185" r="46" fill="#0b2f78" stroke="#ffffff" stroke-width="3.5" />
+                <circle cx="300" cy="185" r="18" fill="#dc2626" />
+                <circle cx="150" cy="120" r="22" fill="#2563eb" stroke="#ffffff" stroke-width="2.5" />
+                <circle cx="450" cy="115" r="22" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" />
+                <circle cx="170" cy="275" r="20" fill="#38bdf8" stroke="#ffffff" stroke-width="2.5" />
+                <circle cx="440" cy="270" r="20" fill="#ef4444" stroke="#ffffff" stroke-width="2.5" />
+              </svg>
+            </div>
+            <div class="news-body">
+              <div class="news-meta">Tháng 12/2026 &bull; DIGITAL SHOWCASE</div>
+              <h3 class="news-title">Giới thiệu các sản phẩm số tiêu biểu của 14 khu phố và doanh nghiệp địa bàn</h3>
+              <p class="news-excerpt">
+                Các khu phố và doanh nghiệp trên địa bàn phường Hà Lầm sẽ mang tới nhiều giải pháp, ứng dụng và sản phẩm số thiết thực phục vụ đời sống và sinh hoạt cộng đồng.
+              </p>
+              <button type="button" class="news-more-btn" data-open-news="news-4">Đọc tóm tắt &rarr;</button>
+            </div>
+          </article>
+
+          <!-- News 5 -->
+          <article class="news-card" data-news-id="news-5">
+            <div class="news-thumb">
+              <span class="news-cat red">Hỗ trợ công dân số</span>
+              <svg viewBox="0 0 600 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa hướng dẫn VNeID mức 2 và dịch vụ công trực tuyến">
+                <defs>
+                  <linearGradient id="n5bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0b2f78" />
+                    <stop offset="55%" stop-color="#0369a1" />
+                    <stop offset="100%" stop-color="#072257" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="375" fill="url(#n5bg)" />
+                <g transform="translate(225 188)">
+                  <rect x="-58" y="-102" width="116" height="204" rx="20" fill="#ffffff" stroke="#93c5fd" stroke-width="3" />
+                  <rect x="-46" y="-82" width="92" height="150" rx="10" fill="#eff6ff" />
+                  <rect x="-24" y="-58" width="48" height="48" rx="10" fill="#dc2626" />
+                  <path d="M-10 -34 L-2 -26 L12 -42" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                  <rect x="-32" y="8" width="64" height="10" rx="5" fill="#0d47c4" />
+                  <rect x="-24" y="26" width="48" height="8" rx="4" fill="#94a3b8" />
+                  <rect x="-24" y="42" width="48" height="8" rx="4" fill="#cbd5e1" />
+                </g>
+                <g transform="translate(390 190)">
+                  <path d="M0 -72 L62 -46 V8 C62 50 32 76 0 90 C-32 76 -62 50 -62 8 V-46 Z" fill="#0d47c4" stroke="#ffffff" stroke-width="3" />
+                  <path d="M-20 8 L-5 24 L24 -10" stroke="#38bdf8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                </g>
+              </svg>
+            </div>
+            <div class="news-body">
+              <div class="news-meta">Tháng 12/2026 &bull; Tiện ích cộng đồng</div>
+              <h3 class="news-title">Hướng dẫn người dân cài đặt VNeID mức 2 và thực hiện dịch vụ công trực tuyến tại Ngày hội</h3>
+              <p class="news-excerpt">
+                Người dân đến tham dự Ngày hội sẽ được trực tiếp hỗ trợ kích hoạt, sử dụng định danh điện tử VNeID mức 2, tiếp cận dịch vụ công trực tuyến và thanh toán không dùng tiền mặt.
+              </p>
+              <button type="button" class="news-more-btn" data-open-news="news-5">Đọc tóm tắt &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHƯƠNG TRÌNH -->
+    <section id="chuong-trinh" class="page-section">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="section-tag"><span class="tag-accent"></span>Chương trình Ngày hội</div>
+          <h2 class="section-title">03 nội dung trọng tâm &amp; <span class="accent-red">trải nghiệm số</span></h2>
+          <p class="section-desc">
+            Các không gian trưng bày, giao lưu và hoạt động hỗ trợ cộng đồng được thiết kế mở, gần gũi để mọi lứa tuổi đều có thể tham quan và trải nghiệm trực tiếp.
+          </p>
+        </div>
+
+        <!-- 03 Main Program Sub-items -->
+        <div class="program-grid">
+          <!-- 1. STEM EXPO -->
+          <article class="program-card">
+            <div class="program-header">
+              <div class="program-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0d47c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="2.2" fill="#dc2626" stroke="none" />
+                  <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(45 12 12)" />
+                  <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-45 12 12)" />
+                </svg>
+              </div>
+              <span class="program-folder-tag">Nội dung 01</span>
+            </div>
+            <h3 class="program-name">STEM EXPO</h3>
+            <p class="program-sub">Trưng bày sản phẩm STEM của 04 trường học</p>
+            <p class="program-text">
+              Không gian giới thiệu các mô hình, học cụ và sản phẩm STEM sáng tạo do thầy và trò 04 nhà trường trên địa bàn phường Hà Lầm thực hiện. Các sản phẩm gắn liền với kiến thức khoa học và ứng dụng gần gũi trong học tập, sinh hoạt hằng ngày, mang đến trải nghiệm trực quan cho khách tham quan.
+            </p>
+            <div class="program-chips" aria-label="Danh sách 04 trường học tham gia">
+              <span class="program-chip">Mầm non Hà Lầm</span>
+              <span class="program-chip">Tiểu học Hà Lầm</span>
+              <span class="program-chip">Tiểu học Cao Thắng</span>
+              <span class="program-chip">THCS Nguyễn Văn Thuộc</span>
+            </div>
+          </article>
+
+          <!-- 2. ROBOFEST -->
+          <article class="program-card card-red">
+            <div class="program-header">
+              <div class="program-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="8" width="16" height="11" rx="3" />
+                  <line x1="12" y1="3" x2="12" y2="8" />
+                  <circle cx="12" cy="2.5" r="1.2" fill="#dc2626" />
+                  <circle cx="9" cy="13.5" r="1.2" fill="#0d47c4" stroke="none" />
+                  <circle cx="15" cy="13.5" r="1.2" fill="#0d47c4" stroke="none" />
+                  <path d="M2 13h2M20 13h2" />
+                </svg>
+              </div>
+              <span class="program-folder-tag">Nội dung 02</span>
+            </div>
+            <h3 class="program-name">ROBOFEST</h3>
+            <p class="program-sub">Thi Robotics học sinh Tiểu học và THCS</p>
+            <p class="program-text">
+              Sân chơi công nghệ sôi nổi dành cho học sinh cấp Tiểu học và Trung học cơ sở yêu thích lắp ráp, lập trình và điều khiển robot. Hoạt động giúp các em giao lưu, cọ xát thực tế, rèn luyện tư duy logic, khả năng làm việc nhóm và niềm say mê khám phá khoa học kỹ thuật.
+            </p>
+            <div class="program-chips">
+              <span class="program-chip">Học sinh Tiểu học</span>
+              <span class="program-chip">Học sinh THCS</span>
+              <span class="program-chip">Lắp ráp &amp; Điều khiển Robot</span>
+            </div>
+          </article>
+
+          <!-- 3. DIGITAL SHOWCASE -->
+          <article class="program-card">
+            <div class="program-header">
+              <div class="program-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0d47c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="12" rx="2" />
+                  <path d="M8 20h8M12 16v4" />
+                  <path d="M8 10l2.5 2.5L16 7.5" stroke="#dc2626" />
+                </svg>
+              </div>
+              <span class="program-folder-tag">Nội dung 03</span>
+            </div>
+            <h3 class="program-name">DIGITAL SHOWCASE</h3>
+            <p class="program-sub">Giới thiệu sản phẩm số của 14 khu phố &amp; doanh nghiệp</p>
+            <p class="program-text">
+              Không gian giới thiệu các mô hình, ứng dụng và sản phẩm chuyển đổi số đến từ 14 khu phố cùng các doanh nghiệp đang hoạt động trên địa bàn phường Hà Lầm. Qua đó lan tỏa các giải pháp số thiết thực phục vụ cộng đồng dân cư, giao tiếp khu phố và hoạt động sản xuất, kinh doanh địa phương.
+            </p>
+            <div class="program-chips">
+              <span class="program-chip">14 Khu phố phường Hà Lầm</span>
+              <span class="program-chip">Doanh nghiệp địa bàn</span>
+              <span class="program-chip">Sản phẩm số thực tiễn</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Support & Experience Activities -->
+        <div class="support-banner" aria-label="Hoạt động trải nghiệm và hỗ trợ người dân">
+          <div class="support-top">
+            <h3>Hoạt động trải nghiệm &amp; hỗ trợ chuyển đổi số cộng đồng</h3>
+            <span class="support-badge">Mở cửa phục vụ người dân tại Ngày hội</span>
+          </div>
+          <div class="support-grid">
+            <div class="support-item">
+              <h4>1. Hướng dẫn VNeID mức 2</h4>
+              <p>Hỗ trợ người dân kiểm tra, cài đặt, kích hoạt và khai thác các tiện ích định danh điện tử VNeID mức 2 ngay trên điện thoại thông minh.</p>
+            </div>
+            <div class="support-item">
+              <h4>2. Dịch vụ công trực tuyến</h4>
+              <p>Trải nghiệm tra cứu thông tin, hướng dẫn thao tác tiếp cận và sử dụng các dịch vụ công trực tuyến nhanh gọn, thuận tiện.</p>
+            </div>
+            <div class="support-item">
+              <h4>3. Thanh toán không dùng tiền mặt</h4>
+              <p>Giới thiệu và hướng dẫn các phương thức thanh toán số an toàn, tiện lợi qua mã QR và ứng dụng ngân hàng trong đời sống hằng ngày.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HÌNH ẢNH -->
+    <section id="hinh-anh" class="page-section section-tinted">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="section-tag"><span class="tag-accent"></span>Thư viện minh họa</div>
+          <h2 class="section-title">Hình ảnh chủ đề <span class="accent-red">STEM, Robotics &amp; Công nghệ số</span></h2>
+          <p class="section-desc">
+            Bộ hình minh họa trực quan phản ánh tinh thần sáng tạo, kết nối và hiện đại của Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026.
+          </p>
+        </div>
+
+        <div class="gallery-filters" role="tablist" aria-label="Lọc hình ảnh theo chủ đề">
+          <button type="button" class="filter-btn is-active" data-filter="all">Tất cả</button>
+          <button type="button" class="filter-btn" data-filter="stem">STEM</button>
+          <button type="button" class="filter-btn" data-filter="robotics">Robotics</button>
+          <button type="button" class="filter-btn" data-filter="digital">Công nghệ số</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Gallery 1: STEM -->
+          <figure class="gallery-card" data-category="stem" data-gallery-title="Không gian sáng tạo STEM EXPO" data-gallery-desc="Minh họa mô hình khoa học, nguyên tử STEM và thí nghiệm gần gũi với học sinh 04 nhà trường trên địa bàn phường Hà Lầm.">
+            <div class="gallery-art">
+              <svg viewBox="0 0 600 412" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa STEM EXPO">
+                <defs>
+                  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#072257" />
+                    <stop offset="55%" stop-color="#1d4ed8" />
+                    <stop offset="100%" stop-color="#38bdf8" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="412" fill="url(#g1)" />
+                <circle cx="490" cy="90" r="88" fill="#ffffff" opacity="0.1" />
+                <g transform="translate(300 206)">
+                  <ellipse cx="0" cy="0" rx="135" ry="50" stroke="#ffffff" stroke-width="3" fill="none" transform="rotate(-32)" />
+                  <ellipse cx="0" cy="0" rx="135" ry="50" stroke="#bae6fd" stroke-width="3" fill="none" transform="rotate(32)" />
+                  <ellipse cx="0" cy="0" rx="135" ry="50" stroke="#fecaca" stroke-width="2.5" fill="none" transform="rotate(90)" />
+                  <circle cx="0" cy="0" r="28" fill="#dc2626" stroke="#ffffff" stroke-width="4" />
+                  <circle cx="114" cy="-64" r="10" fill="#ffffff" />
+                  <circle cx="-114" cy="64" r="10" fill="#38bdf8" />
+                  <circle cx="0" cy="-135" r="9" fill="#fca5a5" />
+                </g>
+              </svg>
+            </div>
+            <figcaption class="gallery-caption">
+              <div>
+                <strong>Không gian sáng tạo STEM</strong>
+                <span>Khoa học gần gũi đời sống</span>
+              </div>
+              <span class="gallery-tag-pill">STEM</span>
+            </figcaption>
+          </figure>
+
+          <!-- Gallery 2: Robotics -->
+          <figure class="gallery-card" data-category="robotics" data-gallery-title="Sân chơi ROBOFEST học đường" data-gallery-desc="Minh họa robot thông minh, cảm biến và bánh răng cơ khí truyền cảm hứng cho học sinh Tiểu học và THCS.">
+            <div class="gallery-art">
+              <svg viewBox="0 0 600 412" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa Robotics">
+                <defs>
+                  <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0b1f52" />
+                    <stop offset="60%" stop-color="#0d47c4" />
+                    <stop offset="100%" stop-color="#b91c1c" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="412" fill="url(#g2)" />
+                <g stroke="#93c5fd" stroke-opacity="0.22" stroke-width="1.5">
+                  <line x1="0" y1="330" x2="600" y2="330" />
+                  <line x1="0" y1="370" x2="600" y2="370" />
+                  <line x1="120" y1="412" x2="220" y2="290" />
+                  <line x1="480" y1="412" x2="380" y2="290" />
+                </g>
+                <g transform="translate(300 212)">
+                  <line x1="0" y1="-124" x2="0" y2="-92" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" />
+                  <circle cx="0" cy="-132" r="12" fill="#ef4444" stroke="#ffffff" stroke-width="2.5" />
+                  <rect x="-76" y="-92" width="152" height="96" rx="26" fill="#072257" stroke="#ffffff" stroke-width="4" />
+                  <rect x="-50" y="-66" width="100" height="44" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+                  <circle cx="-20" cy="-44" r="10" fill="#38bdf8" />
+                  <circle cx="20" cy="-44" r="10" fill="#38bdf8" />
+                  <rect x="-56" y="16" width="112" height="84" rx="20" fill="#1d4ed8" stroke="#bfdbfe" stroke-width="3" />
+                  <rect x="-92" y="28" width="24" height="58" rx="12" fill="#60a5fa" />
+                  <rect x="68" y="28" width="24" height="58" rx="12" fill="#60a5fa" />
+                  <circle cx="0" cy="58" r="17" fill="#dc2626" stroke="#ffffff" stroke-width="3" />
+                </g>
+              </svg>
+            </div>
+            <figcaption class="gallery-caption">
+              <div>
+                <strong>Sân chơi ROBOFEST</strong>
+                <span>Lắp ráp &amp; điều khiển robot</span>
+              </div>
+              <span class="gallery-tag-pill red">Robotics</span>
+            </figcaption>
+          </figure>
+
+          <!-- Gallery 3: Digital / Microchip -->
+          <figure class="gallery-card" data-category="digital" data-gallery-title="Vi mạch &amp; Hạ tầng số" data-gallery-desc="Biểu tượng vi mạch công nghệ, dòng dữ liệu kết nối và tinh thần đổi mới sáng tạo của Không gian số Hà Lầm.">
+            <div class="gallery-art">
+              <svg viewBox="0 0 600 412" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa vi mạch công nghệ số">
+                <defs>
+                  <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#061a44" />
+                    <stop offset="55%" stop-color="#0369a1" />
+                    <stop offset="100%" stop-color="#0d47c4" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="412" fill="url(#g3)" />
+                <g stroke="#7dd3fc" stroke-width="2.5" stroke-opacity="0.45" fill="none">
+                  <path d="M30 100 H170 L210 140" />
+                  <path d="M570 100 H430 L390 140" />
+                  <path d="M30 310 H170 L210 270" />
+                  <path d="M570 310 H430 L390 270" />
+                </g>
+                <g transform="translate(300 206)">
+                  <path d="M-44 -116v30M0 -116v30M44 -116v30M-44 86v30M0 86v30M44 86v30M-116 -44h30M-116 0h30M-116 44h30M86 -44h30M86 0h30M86 44h30" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" />
+                  <rect x="-86" y="-86" width="172" height="172" rx="26" fill="#072257" stroke="#ffffff" stroke-width="4" />
+                  <rect x="-52" y="-52" width="104" height="104" rx="16" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2.5" />
+                  <circle cx="0" cy="0" r="22" fill="#dc2626" stroke="#ffffff" stroke-width="3" />
+                </g>
+              </svg>
+            </div>
+            <figcaption class="gallery-caption">
+              <div>
+                <strong>Vi mạch &amp; Công nghệ số</strong>
+                <span>Nền tảng kết nối tương lai</span>
+              </div>
+              <span class="gallery-tag-pill">Công nghệ số</span>
+            </figcaption>
+          </figure>
+
+          <!-- Gallery 4: STEM Lab -->
+          <figure class="gallery-card" data-category="stem" data-gallery-title="Khám phá thực hành khoa học" data-gallery-desc="Minh họa phòng thực hành STEM với các mô hình kỹ thuật, năng lượng xanh và tư duy thiết kế sáng tạo.">
+            <div class="gallery-art">
+              <svg viewBox="0 0 600 412" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa phòng thực hành STEM">
+                <defs>
+                  <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1e3a8a" />
+                    <stop offset="100%" stop-color="#0284c7" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="412" fill="url(#g4)" />
+                <!-- Stylized Flask + Lightbulb Idea -->
+                <g transform="translate(215 215)">
+                  <path d="M-22 -105 H22 V-42 L74 68 C80 82 70 96 54 96 H-54 C-70 96 -80 82 -74 68 L-22 -42 Z" fill="rgba(255,255,255,0.14)" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+                  <path d="M-46 28 L46 28 L66 72 C70 81 63 88 52 88 H-52 C-63 88 -70 81 -66 72 Z" fill="#38bdf8" opacity="0.85" />
+                  <circle cx="-14" cy="56" r="8" fill="#ffffff" />
+                  <circle cx="18" cy="48" r="6" fill="#ffffff" />
+                  <circle cx="4" cy="10" r="9" fill="#ef4444" />
+                </g>
+                <g transform="translate(405 190)">
+                  <circle cx="0" cy="-16" r="56" fill="#ffffff" opacity="0.16" stroke="#ffffff" stroke-width="3.5" />
+                  <path d="M-24 44 H24 M-18 60 H18" stroke="#93c5fd" stroke-width="7" stroke-linecap="round" />
+                  <path d="M0 -46 V-22 M-22 -16 L-4 -16 M22 -16 L4 -16" stroke="#fde047" stroke-width="4" stroke-linecap="round" />
+                  <circle cx="0" cy="-16" r="14" fill="#dc2626" />
+                </g>
+              </svg>
+            </div>
+            <figcaption class="gallery-caption">
+              <div>
+                <strong>Thực hành khoa học STEM</strong>
+                <span>Ý tưởng sáng tạo học đường</span>
+              </div>
+              <span class="gallery-tag-pill">STEM</span>
+            </figcaption>
+          </figure>
+
+          <!-- Gallery 5: Digital Community -->
+          <figure class="gallery-card" data-category="digital" data-gallery-title="Chuyển đổi số 14 khu phố" data-gallery-desc="Minh họa mạng lưới kết nối số giữa 14 khu phố, doanh nghiệp và dịch vụ tiện ích phục vụ người dân phường Hà Lầm.">
+            <div class="gallery-art">
+              <svg viewBox="0 0 600 412" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa chuyển đổi số 14 khu phố">
+                <defs>
+                  <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#072257" />
+                    <stop offset="60%" stop-color="#0d47c4" />
+                    <stop offset="100%" stop-color="#7f1d1d" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="412" fill="url(#g5)" />
+                <g stroke="#bae6fd" stroke-width="2" stroke-opacity="0.5">
+                  <circle cx="300" cy="206" r="126" fill="none" stroke-dasharray="10 8" />
+                  <circle cx="300" cy="206" r="76" fill="none" />
+                  <line x1="174" y1="206" x2="426" y2="206" />
+                  <line x1="300" y1="80" x2="300" y2="332" />
+                </g>
+                <circle cx="300" cy="206" r="36" fill="#ffffff" />
+                <text x="300" y="214" text-anchor="middle" fill="#072257" font-family="sans-serif" font-size="22" font-weight="900">14</text>
+                <circle cx="300" cy="80" r="14" fill="#dc2626" stroke="#ffffff" stroke-width="3" />
+                <circle cx="426" cy="206" r="14" fill="#38bdf8" stroke="#ffffff" stroke-width="3" />
+                <circle cx="300" cy="332" r="14" fill="#38bdf8" stroke="#ffffff" stroke-width="3" />
+                <circle cx="174" cy="206" r="14" fill="#dc2626" stroke="#ffffff" stroke-width="3" />
+                <circle cx="390" cy="116" r="10" fill="#ffffff" />
+                <circle cx="210" cy="116" r="10" fill="#ffffff" />
+                <circle cx="390" cy="296" r="10" fill="#ffffff" />
+                <circle cx="210" cy="296" r="10" fill="#ffffff" />
+              </svg>
+            </div>
+            <figcaption class="gallery-caption">
+              <div>
+                <strong>Mạng lưới số 14 khu phố</strong>
+                <span>DIGITAL SHOWCASE cộng đồng</span>
+              </div>
+              <span class="gallery-tag-pill">Công nghệ số</span>
+            </figcaption>
+          </figure>
+
+          <!-- Gallery 6: Robotics & Coding -->
+          <figure class="gallery-card" data-category="robotics" data-gallery-title="Lập trình điều khiển &amp; Cơ khí" data-gallery-desc="Minh họa khối lập trình trực quan kết hợp chuyển động bánh răng và cảm biến robot.">
+            <div class="gallery-art">
+              <svg viewBox="0 0 600 412" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa lập trình điều khiển robot">
+                <defs>
+                  <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0f2d74" />
+                    <stop offset="100%" stop-color="#1d4ed8" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="412" fill="url(#g6)" />
+                <!-- Code window -->
+                <rect x="64" y="76" width="260" height="252" rx="16" fill="#071a45" stroke="#60a5fa" stroke-width="2.5" />
+                <circle cx="92" cy="102" r="6" fill="#ef4444" />
+                <circle cx="112" cy="102" r="6" fill="#38bdf8" />
+                <circle cx="132" cy="102" r="6" fill="#ffffff" />
+                <rect x="90" y="132" width="142" height="14" rx="7" fill="#38bdf8" />
+                <rect x="110" y="162" width="170" height="14" rx="7" fill="#ffffff" opacity="0.85" />
+                <rect x="110" y="192" width="128" height="14" rx="7" fill="#ef4444" />
+                <rect x="90" y="222" width="182" height="14" rx="7" fill="#93c5fd" />
+                <rect x="110" y="252" width="146" height="14" rx="7" fill="#38bdf8" opacity="0.7" />
+                <!-- Gears right -->
+                <g transform="translate(442 184)">
+                  <circle cx="0" cy="0" r="68" fill="none" stroke="#38bdf8" stroke-width="14" stroke-dasharray="18 12" />
+                  <circle cx="0" cy="0" r="46" fill="#0b2f78" stroke="#ffffff" stroke-width="3.5" />
+                  <circle cx="0" cy="0" r="18" fill="#dc2626" />
+                </g>
+                <g transform="translate(384 294)">
+                  <circle cx="0" cy="0" r="40" fill="none" stroke="#ffffff" stroke-width="10" stroke-dasharray="12 10" />
+                  <circle cx="0" cy="0" r="24" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2.5" />
+                </g>
+              </svg>
+            </div>
+            <figcaption class="gallery-caption">
+              <div>
+                <strong>Lập trình &amp; Chuyển động</strong>
+                <span>Tư duy kỹ thuật số trẻ</span>
+              </div>
+              <span class="gallery-tag-pill red">Robotics</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIÊN HỆ -->
+    <section id="lien-he" class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag"><span class="tag-accent"></span>Thông tin liên hệ</div>
+          <h2 class="section-title">Đầu mối phối hợp &amp; <span class="accent-red">kênh truyền thông</span></h2>
+          <p class="section-desc">
+            Thông tin đầu mối chính thức của Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <ul class="contact-list">
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 21h18" />
+                    <path d="M5 21V7l7-4 7 4v14" />
+                    <path d="M9 21v-6h6v6" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Đơn vị tổ chức &amp; Đầu mối</strong>
+                  <span>UBND phường Hà Lầm — Phòng Văn hóa - Xã hội là cơ quan đầu mối triển khai và tiếp nhận thông tin phối hợp.</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Địa điểm dự kiến tổ chức</strong>
+                  <span>Sân Trường THCS Nguyễn Văn Thuộc kết hợp Nhà văn hóa Khu phố liên kề, phường Hà Lầm, thành phố Quảng Ninh.</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="18" rx="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Thời gian</strong>
+                  <span>Tháng 12/2026 (ngày tổ chức chính thức sẽ được UBND phường thông báo rộng rãi).</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hashtag-box">
+            <div>
+              <h3>Không gian số Hà Lầm trực tuyến</h3>
+              <p>Cổng thông tin giới thiệu Ngày hội và cập nhật tin tức chính thức hướng tới tên miền dự kiến:</p>
+            </div>
+
+            <div class="domain-display" aria-label="Tên miền dự kiến">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d47c4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+              khonggiansohalam.com
+            </div>
+
+            <div>
+              <p style="font-weight: 700; color: var(--blue-deep); margin-bottom: 10px;">Hashtag truyền thông chính thức:</p>
+              <div class="hashtag-pills">
+                <span class="hashtag-pill">#HaLamTechfest2026</span>
+                <span class="hashtag-pill red">#KhongGianSoHaLam</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <svg class="brand-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo công nghệ chân trang Hà Lầm Techfest 2026">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#0d47c4" />
+            <rect x="4" y="4" width="56" height="56" rx="14" stroke="#93c5fd" stroke-opacity="0.55" stroke-width="1.5" />
+            <path d="M23 9v8M32 9v8M41 9v8M23 47v8M32 47v8M41 47v8M9 23h8M9 32h8M9 41h8M47 23h8M47 32h8M47 41h8" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" />
+            <rect x="17" y="17" width="30" height="30" rx="7" fill="#072257" stroke="#ffffff" stroke-width="2.4" />
+            <ellipse cx="32" cy="32" rx="11" ry="5" transform="rotate(-35 32 32)" stroke="#93c5fd" stroke-width="1.6" />
+            <ellipse cx="32" cy="32" rx="11" ry="5" transform="rotate(35 32 32)" stroke="#ffffff" stroke-width="1.6" />
+            <circle cx="32" cy="32" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+          </svg>
+          <div>
+            <h3>HÀ LẦM TECHFEST 2026</h3>
+            <p>Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026.<br />Chủ đề: Sáng tạo từ những điều gần gũi - Kết nối tương lai số.</p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Danh mục</h4>
+          <ul class="footer-links">
+            <li><a href="#trang-chu">Trang chủ</a></li>
+            <li><a href="#gioi-thieu">Giới thiệu</a></li>
+            <li><a href="#tin-tuc">Tin tức</a></li>
+            <li><a href="#chuong-trinh">Chương trình</a></li>
+            <li><a href="#hinh-anh">Hình ảnh</a></li>
+            <li><a href="#lien-he">Liên hệ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Đầu mối &amp; Tên miền</h4>
+          <ul class="footer-meta-list">
+            <li><strong>Đơn vị tổ chức:</strong> UBND phường Hà Lầm</li>
+            <li><strong>Đầu mối:</strong> Phòng Văn hóa - Xã hội</li>
+            <li><strong>Tên miền dự kiến:</strong> khonggiansohalam.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Không gian số Hà Lầm — UBND phường Hà Lầm</span>
+        <span>#HaLamTechfest2026 &bull; #KhongGianSoHaLam</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- REUSABLE MODAL (News details & Gallery preview) -->
+  <div class="modal-backdrop" id="contentModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Đóng cửa sổ">&times;</button>
+      <div class="modal-visual" id="modalVisual"></div>
+      <div class="modal-body">
+        <div class="modal-meta" id="modalMeta"></div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-text" id="modalText"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      /* 1. Mobile Menu Toggle */
+      var menuToggle = document.getElementById('menuToggle');
+      var mainNav = document.getElementById('mainNav');
+      if (menuToggle && mainNav) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = mainNav.classList.toggle('is-open');
+          menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+        mainNav.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mainNav.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      /* 2. Stacked Hero Crossfade Slider */
+      var slides = Array.prototype.slice.call(document.querySelectorAll('#heroSlides .hero-slide'));
+      var dots = Array.prototype.slice.call(document.querySelectorAll('#slideDots .slide-dot'));
+      var badgeEl = document.getElementById('slideIndexBadge');
+      var captionEl = document.getElementById('slideCaptionText');
+      var prevBtn = document.getElementById('prevSlide');
+      var nextBtn = document.getElementById('nextSlide');
+      var currentSlide = 0;
+      var autoTimer = null;
+
+      function goToSlide(index) {
+        if (!slides.length) return;
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach(function (slide, idx) {
+          slide.classList.toggle('is-active', idx === currentSlide);
+        });
+        dots.forEach(function (dot, idx) {
+          dot.classList.toggle('is-active', idx === currentSlide);
+        });
+        if (badgeEl) {
+          badgeEl.textContent = '0' + (currentSlide + 1) + ' / 0' + slides.length;
+        }
+        if (captionEl) {
+          captionEl.textContent = slides[currentSlide].getAttribute('data-slide-title') || '';
+        }
+      }
+
+      function startAutoSlider() {
+        stopAutoSlider();
+        autoTimer = window.setInterval(function () {
+          goToSlide(currentSlide + 1);
+        }, 4800);
+      }
+
+      function stopAutoSlider() {
+        if (autoTimer) {
+          window.clearInterval(autoTimer);
+          autoTimer = null;
+        }
+      }
+
+      dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          var idx = parseInt(dot.getAttribute('data-slide'), 10);
+          goToSlide(idx);
+          startAutoSlider();
+        });
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          goToSlide(currentSlide - 1);
+          startAutoSlider();
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          goToSlide(currentSlide + 1);
+          startAutoSlider();
+        });
+      }
+
+      startAutoSlider();
+
+      /* 3. Gallery Category Filter */
+      var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+      var galleryCards = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .gallery-card'));
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+          galleryCards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            var show = filter === 'all' || cat === filter;
+            card.classList.toggle('is-hidden', !show);
+          });
+        });
+      });
+
+      /* 4. News & Gallery Modal Preview */
+      var modal = document.getElementById('contentModal');
+      var modalClose = document.getElementById('modalClose');
+      var modalVisual = document.getElementById('modalVisual');
+      var modalMeta = document.getElementById('modalMeta');
+      var modalTitle = document.getElementById('modalTitle');
+      var modalText = document.getElementById('modalText');
+
+      var newsDetails = {
+        'news-1': {
+          meta: 'Tháng 12/2026 • Công tác chuẩn bị',
+          title: 'Phường Hà Lầm tích cực chuẩn bị tổ chức Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số 2026',
+          text: 'UBND phường Hà Lầm đang triển khai công tác chuẩn bị cho Ngày hội Khoa học công nghệ - STEM và Chuyển đổi số phường Hà Lầm 2026 (HÀ LẦM TECHFEST 2026), với Phòng Văn hóa - Xã hội là đơn vị đầu mối. Ngày hội dự kiến diễn ra trong tháng 12/2026 tại Sân Trường THCS Nguyễn Văn Thuộc kết hợp Nhà văn hóa Khu phố liên kề, phường Hà Lầm, thành phố Quảng Ninh với quy mô khoảng 800-1.000 người tham gia. Ngày tổ chức chính thức sẽ được thông báo trong thời gian tới.'
+        },
+        'news-2': {
+          meta: 'Tháng 12/2026 • STEM EXPO',
+          title: '04 trường học trên địa bàn phường tham gia không gian trưng bày sản phẩm STEM',
+          text: 'Trong khuôn khổ nội dung STEM EXPO của Ngày hội, 04 trường học trên địa bàn gồm Trường Mầm non Hà Lầm, Trường Tiểu học Hà Lầm, Trường Tiểu học Cao Thắng và Trường THCS Nguyễn Văn Thuộc đang chuẩn bị các mô hình và sản phẩm STEM gắn với học tập, đời sống để trưng bày, giới thiệu tới học sinh, giáo viên, phụ huynh và người dân địa phương.'
+        },
+        'news-3': {
+          meta: 'Tháng 12/2026 • ROBOFEST',
+          title: 'Sân chơi thi Robotics dành cho học sinh Tiểu học và THCS tại Hà Lầm Techfest 2026',
+          text: 'Hoạt động ROBOFEST dành cho học sinh cấp Tiểu học và THCS là một trong những điểm nhấn công nghệ tại Ngày hội. Đây là dịp để các em học sinh giao lưu, trải nghiệm lắp ráp, lập trình và điều khiển robot, góp phần lan tỏa tinh thần yêu thích khoa học kỹ thuật và sáng tạo trong nhà trường.'
+        },
+        'news-4': {
+          meta: 'Tháng 12/2026 • DIGITAL SHOWCASE',
+          title: 'Giới thiệu các sản phẩm số tiêu biểu của 14 khu phố và doanh nghiệp địa bàn',
+          text: 'Không gian DIGITAL SHOWCASE tại Ngày hội sẽ giới thiệu các sản phẩm, ứng dụng và mô hình chuyển đổi số của 14 khu phố cùng các doanh nghiệp trên địa bàn phường Hà Lầm. Hoạt động nhằm chia sẻ kinh nghiệm thực tiễn và đưa công nghệ số đến gần hơn với cộng đồng dân cư.'
+        },
+        'news-5': {
+          meta: 'Tháng 12/2026 • Tiện ích cộng đồng',
+          title: 'Hướng dẫn người dân cài đặt VNeID mức 2 và thực hiện dịch vụ công trực tuyến tại Ngày hội',
+          text: 'Song hành cùng các khu vực trưng bày và giao lưu công nghệ, Ngày hội còn bố trí khu vực hỗ trợ trực tiếp cho người dân phường Hà Lầm tiếp cận định danh điện tử VNeID mức 2, thực hành sử dụng dịch vụ công trực tuyến và trải nghiệm thanh toán không dùng tiền mặt một cách thuận tiện, gần gũi.'
+        }
+      };
+
+      function openModal(svgMarkup, meta, title, text) {
+        if (!modal) return;
+        modalVisual.innerHTML = svgMarkup;
+        modalMeta.textContent = meta;
+        modalTitle.textContent = title;
+        modalText.textContent = text;
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        if (!modal) return;
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('[data-open-news]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-open-news');
+          var card = document.querySelector('[data-news-id="' + id + '"]');
+          var info = newsDetails[id];
+          if (card && info) {
+            var svg = card.querySelector('.news-thumb svg');
+            openModal(svg ? svg.outerHTML : '', info.meta, info.title, info.text);
+          }
+        });
+      });
+
+      galleryCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          var svg = card.querySelector('.gallery-art svg');
+          var title = card.getAttribute('data-gallery-title') || '';
+          var desc = card.getAttribute('data-gallery-desc') || '';
+          var pill = card.querySelector('.gallery-tag-pill');
+          openModal(svg ? svg.outerHTML : '', 'Thư viện hình ảnh • ' + (pill ? pill.textContent : ''), title, desc);
+        });
+      });
+
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeModal();
+      });
+
+      /* 5. Active nav highlight on scroll */
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+      var trackedIds = ['trang-chu', 'gioi-thieu', 'tin-tuc', 'chuong-trinh', 'hinh-anh', 'lien-he'];
+      window.addEventListener('scroll', function () {
+        var scrollPos = window.scrollY + 130;
+        var activeId = 'trang-chu';
+        trackedIds.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el && el.offsetTop <= scrollPos) {
+            activeId = id;
+          }
+        });
+        navLinks.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + activeId);
+        });
+      }, { passive: true });
+    })();
+  </script>
+</body>
+</html>

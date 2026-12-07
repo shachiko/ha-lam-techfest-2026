@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>HÀ LẦM TECHFEST 2026 — UBND Phường Hà Lầm</title>
+  <meta name="description" content="Trang chào HÀ LẦM TECHFEST 2026 — UBND phường Hà Lầm. Mời bạn bấm vào đây để trải nghiệm các sản phẩm số." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230d47c4'/%3E%3Cstop offset='100%25' stop-color='%23072257'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Crect x='18' y='18' width='28' height='28' rx='6' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23dc2626'/%3E%3Cpath d='M25 10v8M32 10v8M39 10v8M25 46v8M32 46v8M39 46v8M10 25h8M10 32h8M10 39h8M46 25h8M46 32h8M46 39h8' stroke='%2338bdf8' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      overscroll-behavior: none;
+      background-color: #061738;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .splash {
+      position: relative;
+      width: 100%;
+      max-width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      max-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      isolation: isolate;
+      padding:
+        max(18px, env(safe-area-inset-top))
+        max(16px, env(safe-area-inset-right))
+        max(36px, env(safe-area-inset-bottom))
+        max(16px, env(safe-area-inset-left));
+    }
+
+    /* Stacked crossfade photo background */
+    .bg-stage {
+      position: absolute;
+      inset: 0;
+      z-index: -3;
+      overflow: hidden;
+    }
+
+    .bg-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition:
+        opacity 2.2s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 8.2s ease-out;
+      will-change: opacity, transform;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    img.bg-slide {
+      object-fit: cover;
+      transform: scale(1.05);
+      filter: blur(2.4px) saturate(1.16) brightness(0.86);
+    }
+
+    .bg-slide.pos-mo   { object-position: 50% 48%; }
+    .bg-slide.pos-stem { object-position: 50% 42%; }
+
+    /* Soft permanent base glow blended underneath so transitions feel seamless */
+    img.bg-slide.is-under {
+      opacity: 0.28;
+      transform: scale(1.08);
+    }
+
+    img.bg-slide.is-active {
+      opacity: 1;
+      transform: scale(1.11);
+      z-index: 2;
+    }
+
+    /* Dedicated crisp & full-bleed sailboat slide */
+    .bg-slide.slide-halong {
+      overflow: hidden;
+      background-color: #0b1d36;
+      transform: none;
+      filter: none;
+    }
+
+    .bg-slide.slide-halong.is-under {
+      opacity: 0.28;
+      transform: none;
+    }
+
+    .bg-slide.slide-halong.is-active {
+      opacity: 1;
+      transform: none;
+      z-index: 2;
+    }
+
+    .halong-fill {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 68% 50%;
+      transform: scale(1.1);
+      filter: blur(18px) saturate(1.12) brightness(0.84);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .halong-sharp {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      width: 100%;
+      height: 100%;
+      transform: translateY(-50%);
+      object-fit: cover;
+      object-position: 62% 50%;
+      filter: contrast(1.05) saturate(1.08) brightness(1.02);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    @media (max-aspect-ratio: 4/3) {
+      .halong-sharp {
+        height: min(100%, 122vw);
+        object-position: 70% 50%;
+        -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.85) 6%, #000 11%, #000 89%, rgba(0, 0, 0, 0.85) 94%, transparent 100%);
+        mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.85) 6%, #000 11%, #000 89%, rgba(0, 0, 0, 0.85) 94%, transparent 100%);
+      }
+    }
+
+    @media (max-aspect-ratio: 3/4) {
+      .halong-sharp {
+        height: min(100%, 116vw);
+        object-position: 71% 50%;
+      }
+    }
+
+    /* Multi-layer gradient & soft frosted scrim for crisp readability */
+    .bg-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      transition: opacity 1.4s ease;
+    }
+
+    .bg-overlay-default {
+      background:
+        radial-gradient(ellipse 85% 65% at 50% 48%, rgba(5, 22, 58, 0.62) 0%, rgba(4, 15, 42, 0.78) 68%, rgba(3, 10, 28, 0.9) 100%),
+        linear-gradient(180deg, rgba(7, 34, 87, 0.62) 0%, rgba(8, 30, 78, 0.36) 46%, rgba(6, 20, 52, 0.76) 100%);
+      opacity: 1;
+    }
+
+    /* Light gradient scrim for sailboat slide so red sails & water appear vivid and sharp */
+    .bg-overlay-halong {
+      background:
+        radial-gradient(ellipse 76% 36% at 50% 49%, rgba(4, 16, 44, 0.34) 0%, rgba(4, 16, 44, 0.12) 56%, rgba(3, 12, 34, 0.16) 100%),
+        linear-gradient(180deg, rgba(5, 20, 54, 0.24) 0%, rgba(5, 20, 54, 0.04) 28%, rgba(5, 20, 54, 0.04) 74%, rgba(4, 15, 38, 0.32) 100%);
+      opacity: 0;
+    }
+
+    .splash.is-halong-active .bg-overlay-default {
+      opacity: 0;
+    }
+
+    .splash.is-halong-active .bg-overlay-halong {
+      opacity: 1;
+    }
+
+    /* Subtle tech light aura */
+    .bg-glow {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 22% 24%, rgba(56, 189, 248, 0.22), transparent 44%),
+        radial-gradient(circle at 78% 76%, rgba(220, 38, 38, 0.2), transparent 46%),
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+      pointer-events: none;
+      transition: opacity 1.4s ease;
+    }
+
+    .splash.is-halong-active .bg-glow {
+      opacity: 0.24;
+    }
+
+    /* Main centered content: strictly 3 text elements */
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 980px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: clamp(22px, 4.5vh, 42px);
+      animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* 1. Top agency label */
+    .agency-label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      max-width: 100%;
+      padding: 9px 20px;
+      border-radius: 999px;
+      background: rgba(7, 34, 87, 0.62);
+      border: 1px solid rgba(147, 197, 253, 0.48);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      font-size: clamp(0.74rem, 2.8vw, 1.06rem);
+      font-weight: 700;
+      letter-spacing: clamp(0.08em, 0.35vw, 0.2em);
+      text-transform: uppercase;
+      white-space: nowrap;
+      color: #f0f9ff;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.72);
+      box-shadow: 0 8px 26px rgba(2, 10, 30, 0.42);
+    }
+
+    .agency-label::before,
+    .agency-label::after {
+      content: "";
+      width: 18px;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, #38bdf8, transparent);
+      flex-shrink: 0;
+    }
+
+    /* 2. Center 3D Title */
+    .title-wrap {
+      perspective: 900px;
+      width: 100%;
+      max-width: 100%;
+      padding: 4px 4px;
+    }
+
+    .title-3d {
+      margin: 0 auto;
+      max-width: 100%;
+      width: min(100%, 15ch);
+      font-size: clamp(2rem, 8.8vw, 5.9rem);
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      text-wrap: balance;
+      overflow-wrap: break-word;
+      color: #ffffff;
+      transform: rotateX(7deg);
+      transform-style: preserve-3d;
+      /* Multi-layer 3D extruded CSS text-shadow */
+      text-shadow:
+        0 1px 0 #e0f2fe,
+        0 2px 0 #bae6fd,
+        0 3px 0 #7dd3fc,
+        0 4px 0 #38bdf8,
+        0 5px 0 #2563eb,
+        0 6px 0 #1d4ed8,
+        0 7px 0 #1e40af,
+        0 8px 0 #1e3a8a,
+        0 9px 0 #172554,
+        0 10px 0 #0c1a42,
+        0 12px 14px rgba(2, 8, 28, 0.78),
+        0 20px 34px rgba(2, 8, 28, 0.85),
+        0 0 38px rgba(56, 189, 248, 0.5);
+    }
+
+    /* 3. Bottom invitation CTA button */
+    .cta-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      max-width: min(92vw, 620px);
+      min-height: 58px;
+      padding: 16px 32px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #2563eb 0%, #0d47c4 48%, #dc2626 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.48);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: clamp(0.98rem, 3.3vw, 1.22rem);
+      font-weight: 700;
+      line-height: 1.38;
+      letter-spacing: 0.01em;
+      text-align: center;
+      box-shadow:
+        0 14px 36px rgba(5, 16, 48, 0.62),
+        0 0 0 0 rgba(56, 189, 248, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      overflow: hidden;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+      animation: pulseRing 2.8s infinite;
+    }
+
+    .cta-btn::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.34) 50%, transparent 100%);
+      transform: skewX(-20deg);
+      animation: sheen 4.2s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-3px) scale(1.015);
+      filter: brightness(1.08);
+      box-shadow:
+        0 18px 44px rgba(5, 16, 48, 0.72),
+        0 0 28px rgba(56, 189, 248, 0.52),
+        inset 0 1px 0 rgba(255, 255, 255, 0.55);
+    }
+
+    .cta-btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .cta-btn:focus-visible {
+      outline: 3px solid #38bdf8;
+      outline-offset: 4px;
+    }
+
+    .cta-arrow {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      transition: transform 0.22s ease;
+    }
+
+    .cta-btn:hover .cta-arrow {
+      transform: translateX(4px);
+    }
+
+    /* Subtle non-text slide indicators */
+    .slide-dots {
+      position: absolute;
+      bottom: max(18px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 12;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slide-dot {
+      width: 28px;
+      height: 4px;
+      border: 0;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.32);
+      cursor: pointer;
+      padding: 0;
+      transition: width 0.35s ease, background-color 0.35s ease;
+    }
+
+    .slide-dot.is-active {
+      width: 46px;
+      background: #38bdf8;
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.8);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes sheen {
+      0%, 58% { left: -120%; }
+      100%    { left: 165%; }
+    }
+
+    @keyframes pulseRing {
+      0%   { box-shadow: 0 14px 36px rgba(5, 16, 48, 0.62), 0 0 0 0 rgba(56, 189, 248, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.45); }
+      70%  { box-shadow: 0 14px 36px rgba(5, 16, 48, 0.62), 0 0 0 14px rgba(56, 189, 248, 0), inset 0 1px 0 rgba(255, 255, 255, 0.45); }
+      100% { box-shadow: 0 14px 36px rgba(5, 16, 48, 0.62), 0 0 0 0 rgba(56, 189, 248, 0), inset 0 1px 0 rgba(255, 255, 255, 0.45); }
+    }
+
+    @media (max-width: 600px) {
+      .hero-content {
+        gap: clamp(20px, 4.2dvh, 32px);
+      }
+
+      .agency-label {
+        padding: 8px 14px;
+        letter-spacing: 0.1em;
+        gap: 8px;
+      }
+
+      .agency-label::before,
+      .agency-label::after {
+        width: 10px;
+      }
+
+      .title-3d {
+        font-size: clamp(1.9rem, 9.6vw, 3.4rem);
+        line-height: 1.12;
+        letter-spacing: 0.025em;
+        text-shadow:
+          0 1px 0 #e0f2fe,
+          0 2px 0 #bae6fd,
+          0 3px 0 #38bdf8,
+          0 4px 0 #2563eb,
+          0 5px 0 #1d4ed8,
+          0 6px 0 #1e3a8a,
+          0 7px 0 #0c1a42,
+          0 10px 14px rgba(2, 8, 28, 0.8),
+          0 16px 28px rgba(2, 8, 28, 0.86),
+          0 0 28px rgba(56, 189, 248, 0.48);
+      }
+
+      .cta-btn {
+        width: 100%;
+        max-width: 100%;
+        min-height: 60px;
+        padding: 16px 20px;
+        border-radius: 20px;
+        font-size: clamp(0.95rem, 3.8vw, 1.12rem);
+      }
+    }
+
+    @media (max-height: 540px) {
+      .splash {
+        padding-top: max(12px, env(safe-area-inset-top));
+        padding-bottom: max(28px, env(safe-area-inset-bottom));
+      }
+
+      .hero-content {
+        gap: 14px;
+      }
+
+      .title-3d {
+        font-size: clamp(1.7rem, 7.2vw, 3.2rem);
+      }
+
+      .cta-btn {
+        min-height: 48px;
+        padding: 12px 22px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bg-slide,
+      .bg-overlay,
+      .bg-glow,
+      .hero-content,
+      .cta-btn,
+      .cta-btn::before {
+        animation: none !important;
+        transition: opacity 0.6s ease !important;
+      }
+      img.bg-slide.is-active {
+        transform: scale(1.04);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="splash is-halong-active">
+    <div class="bg-stage" aria-hidden="true">
+      <div class="bg-slide slide-halong is-active">
+        <img class="halong-fill" src="anh-thuyen-buom-do-ha-long.jpg" alt="" decoding="async" fetchpriority="high" />
+        <img class="halong-sharp" src="anh-thuyen-buom-do-ha-long.jpg" alt="" decoding="async" fetchpriority="high" />
+      </div>
+      <img class="bg-slide pos-mo is-under" src="anh-mo-gian-chong-lo.jpg" alt="" decoding="async" fetchpriority="low" />
+      <img class="bg-slide pos-stem" src="anh-hoc-sinh-stem-robotics.png" alt="" decoding="async" fetchpriority="low" />
+    </div>
+    <div class="bg-overlay bg-overlay-default" aria-hidden="true"></div>
+    <div class="bg-overlay bg-overlay-halong" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <section class="hero-content">
+      <p class="agency-label">UBND PHƯỜNG HÀ LẦM</p>
+
+      <div class="title-wrap">
+        <h1 class="title-3d">HÀ LẦM TECHFEST 2026</h1>
+      </div>
+
+      <a class="cta-btn" href="trang-chinh.html">
+        <span>Mời bạn bấm vào đây để trải nghiệm các sản phẩm số</span>
+        <svg class="cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"></path>
+          <path d="m13 6 6 6-6 6"></path>
+        </svg>
+      </a>
+    </section>
+
+    <div class="slide-dots" aria-hidden="true">
+      <button type="button" class="slide-dot is-active" data-index="0" tabindex="-1"></button>
+      <button type="button" class="slide-dot" data-index="1" tabindex="-1"></button>
+      <button type="button" class="slide-dot" data-index="2" tabindex="-1"></button>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var splash = document.querySelector('.splash');
+      var slides = Array.prototype.slice.call(document.querySelectorAll('.bg-slide'));
+      var dots = Array.prototype.slice.call(document.querySelectorAll('.slide-dot'));
+      var current = 0;
+      var timer = null;
+      var intervalMs = 5600;
+
+      function showSlide(nextIndex) {
+        current = (nextIndex + slides.length) % slides.length;
+        var nextUnder = (current + 1) % slides.length;
+
+        if (splash) {
+          splash.classList.toggle('is-halong-active', current === 0);
+        }
+
+        slides.forEach(function (slide, idx) {
+          slide.classList.toggle('is-active', idx === current);
+          slide.classList.toggle('is-under', idx === nextUnder);
+        });
+
+        dots.forEach(function (dot, idx) {
+          dot.classList.toggle('is-active', idx === current);
+        });
+      }
+
+      function startAuto() {
+        stopAuto();
+        timer = window.setInterval(function () {
+          showSlide(current + 1);
+        }, intervalMs);
+      }
+
+      function stopAuto() {
+        if (timer) {
+          window.clearInterval(timer);
+          timer = null;
+        }
+      }
+
+      dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          var idx = parseInt(dot.getAttribute('data-index'), 10);
+          if (!isNaN(idx)) {
+            showSlide(idx);
+            startAuto();
+          }
+        });
+      });
+
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) {
+          stopAuto();
+        } else {
+          startAuto();
+        }
+      });
+
+      showSlide(0);
+      startAuto();
+    })();
+  </script>
+</body>
+</html>
